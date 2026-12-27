@@ -21,3 +21,8 @@ p{color:var(--muted)}.hero p:not(.eyebrow){max-width:650px;font-size:1.2rem}
 footer{margin-top:60px;color:#aabbd1;border-top:1px solid #29374d}
 @media(max-width:600px){header,main,footer{padding:18px}.hero{padding:54px 0}.card{padding:20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.mosaic,body.civis,body.academy,body.kids{--accent:var(--division)}
+.division-hero{border-bottom:1px solid #30445e}
+.division-section{padding:28px 0}
+.division-section>p{max-width:760px}
+.division-section .card h3{margin-bottom:0}
