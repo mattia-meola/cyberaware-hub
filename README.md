@@ -2,10 +2,14 @@
 
 Hub centrale CyberAware: MOSAIC, CIVIS, CyberAware Academy e CyberAware Kids.
 
-## Versione 0.3
+## Stato del sito
 - Homepage con quattro divisioni e colori distintivi.
-- Pagine introduttive con ambiti di lavoro per ogni divisione.
-- CSS condiviso, responsive e navigazione da tastiera.
+- Pagine di presentazione delle divisioni, con navigazione responsive.
+- MOSAIC: piattaforma B2B esistente, presentazione istituzionale.
+- CIVIS: proposta di assistenza documentale per i cittadini.
+- Academy e Kids: progetti educativi in sviluppo.
+
+Le pagine presentano i progetti senza promettere funzionalità applicative non confermate. I contenuti saranno aggiornati con lo sviluppo delle app.
 
 ## Avvio locale
 Aprire `index.html` nel browser.
@@ -17,5 +21,3 @@ GitHub Pages: branch `main`, cartella `/` (root).
 - `index.html`: hub centrale
 - `mosaic.html`, `civis.html`, `academy.html`, `kids.html`: divisioni
 - `assets/css/style.css`: stile condiviso
-
-Le pagine sono introduttive; i contenuti di dettaglio e le funzionalità dei prodotti sono da sviluppare.
