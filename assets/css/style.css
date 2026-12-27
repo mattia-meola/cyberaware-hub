@@ -35,3 +35,5 @@ header{gap:16px;flex-wrap:wrap}nav a[aria-current="page"]{color:var(--accent);te
 
 .hub-hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(200px,1fr);align-items:center;gap:32px}.hub-graphic{width:100%;max-width:360px;justify-self:center;filter:drop-shadow(0 0 24px #70e1d420)}.hub-graphic svg{display:block;width:100%;height:auto}.hub-hero h1{font-size:clamp(2.4rem,5vw,4.4rem)}
 @media(max-width:760px){.hub-hero{grid-template-columns:1fr;gap:16px}.hub-graphic{max-width:220px;justify-self:start}}
+
+.brand{display:inline-flex;align-items:center;flex-shrink:0}.brand img{display:block;width:170px;height:auto}
